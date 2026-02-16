@@ -1,0 +1,46 @@
+.ticket-card {
+    width: 350px;
+    background: #310066; 
+    border-radius: 15px;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(136, 62, 215, 0.3);
+    display: flex;
+    flex-direction: column; 
+    gap: 16px;              
+    align-items: center;
+    padding: 20px;
+}
+
+.event-img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.ticket-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.counter-box {
+    margin: 15px 0;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+}
+
+.primary-btn {
+    background: linear-gradient(to right, #883ED7, #E056FD);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.primary-btn:active {
+    transform: scale(0.95); /* Click feedback */
+}
