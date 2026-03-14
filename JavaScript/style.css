@@ -1,0 +1,23 @@
+.navbar {
+    display: flex;
+    justify: center;
+}
+
+.option{
+    display: flex;
+}
+
+.question{
+    display: grid;
+    background: #faaaaa;
+}
+
+.btn{
+    background: #ff3b3b;
+    color: #FFF;
+    border-radius: 15px; 
+}
+
+.hidden{
+    display: none;
+}

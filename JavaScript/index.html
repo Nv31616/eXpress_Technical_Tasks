@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Marvel Trivia Quiz</h1>
+        <p id="quizTimer">Time: 02:00</p>
+    </div>
+    <div>
+        <p id="questionTimer">00:12</p>
+    </div>
+    <button class="btn" id="quizButton">Start Quiz</button>
+    <button class="btn" id="questionButton">Start Question</button>
+    <button class="btn" id="scoreButton">Calculate Score</button>
+    <button class="btn" id="nextButton">Next Question</button>
+
+    <div class="question hidden" id="">
+        <p id="qText">Who is the leader of Avengers?</p>
+
+        <div class="option">
+            <input type="radio" name="mcq" value="A" id="optionA">
+            <label for="optionA">Daredevil</label>
+        </div>
+
+        <div class="option">
+            <input type="radio" name="mcq" value="B" id="optionB">
+            <label for="optionB">Hulk</label>  
+        </div>
+
+        <div class="option">
+            <input type="radio" name="mcq" value="C" id="optionC">
+            <label for="optionC">Captian America</label>
+        </div>
+
+        <div class="option">
+            <input type="radio" name="mcq" value="D" id="optionD">
+            <label for="optionD">Spider-Man</label>        
+        </div>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
