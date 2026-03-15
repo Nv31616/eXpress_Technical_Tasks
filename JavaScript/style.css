@@ -14,27 +14,59 @@ img {
 
 .navbar {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     background-color: #F0131E;
-    height: 70px;
+    height: 50px;
+    padding: 10px;
+    color: white;
+    margin-bottom: 15px;
 }
 
 #title {
     font-weight: bolder;
     color: #FFF;
+    
 }
 
-.option{
+.option {
     display: flex;
-    
+    gap: 4px;
+    cursor: pointer;
+    padding: 2px;
+}
+
+.option:hover{
+    border: #F0131E 2px solid;
+    border-radius: 4px;
+}
+
+.option label {
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+.option input {
+    cursor: pointer;
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
 }
 
 .question{
     display: grid;
     background: #faaaaa;
     border-radius: 10px;
-    color: #FFF;
+    padding: 10px;
+    width: 50%;
+    margin: 10px;
+    font-size: large;
+}
+
+#nextButton{
+    margin-left: auto;
 }
 
 .btn{
@@ -42,8 +74,12 @@ img {
     color: #FFF;
     border-radius: 8px;
     border: none;
-    cursor: pointer;
     padding: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #f62b35;
 }
 
 .hidden{
@@ -51,6 +87,45 @@ img {
 }
 
 #score{
-    font-size: 32px;
-    font: bold;
+    font-size: 60px;
+    font: bolder;
+    color: #F0131E;
+}
+
+.resultHidden{
+    display: none;
+}
+
+.resultActive {
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    align-items: center;
+    background: #faaaaa;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.instructionsActive {
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    align-items: center;
+    background: #faaaaa;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    font-size: x-large;
+}
+
+.instructionsHidden {
+    display: none;
+}
+
+#summary{
+    border-spacing: 15px;
+    text-align: center;
 }

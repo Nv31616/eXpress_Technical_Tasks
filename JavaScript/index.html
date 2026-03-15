@@ -12,43 +12,73 @@
         <h1 id="title">Trivia Quiz</h1>
         <p id="quizTimer">Quiz Time: 02:00</p>
     </div>
-    <div>
-        <p id="questionTimer">00:12</p>
+
+    <div class="instructionsActive" id="instructions">
+        <h2>Instructions</h2>
+        <br>
+        <ol>
+            <li>The quiz consists of 10 questions.</li>
+            <br>
+            <li>The time limit for entire quiz is 2 mins.</li>
+            <br>
+            <li>The time limit for each question is 12 sec.</li>
+            <br>
+            <li>Each question has 1 point, there is no negative marking.</li>
+            <br>
+            <li>Your score will be displayed at the end of the quiz.</li>
+            <br>
+        </ol>
+        <button class="btn" id="quizButton">Start Quiz</button>
     </div>
-    <button class="btn" id="quizButton">Start Quiz</button>
-    <button class="btn" id="questionButton">Start Question</button>
-    <button class="btn" id="scoreButton">Calculate Score</button>
-    <button class="btn" id="nextButton">Next Question</button>
-    <button class="btn" id="submitButton">Submit & View Results</button>
 
-    <div class="question hidden" id="">
-        <p id="qText">Who is the leader of Avengers?</p>
 
+    <div class="question hidden">
+        <div class="top">
+            <p id="qText">Who is the leader of Avengers?</p>
+            <p id="questionTimer">00:12</p>
+        </div>
+        <br>
         <div class="option">
             <input type="radio" name="mcq" value="A" id="optionA">
             <label for="optionA">Daredevil</label>
         </div>
-
+        <br>
         <div class="option">
             <input type="radio" name="mcq" value="B" id="optionB">
             <label for="optionB">Hulk</label>  
         </div>
-
+        <br>
         <div class="option">
             <input type="radio" name="mcq" value="C" id="optionC">
             <label for="optionC">Captian America</label>
         </div>
-
+        <br>
         <div class="option">
             <input type="radio" name="mcq" value="D" id="optionD">
             <label for="optionD">Spider-Man</label>        
         </div>
-
+        <br>
+        <button class="btn" id="nextButton">Next Question</button>
+        <button class="btn hidden" id="submitButton">Submit & View Results</button>
+        
     </div>
 
-    <div class="Result hidden">
+    <div class="resultHidden" id="Result">
         <h2>Your Score is</h2>
-        <p id="Score"></p>
+        <p id="score">5</p>
+        <br>
+        <table id="summary">
+            <thead>
+                <th>Question No</th>
+                <th>Question</th>
+                <th>Chosen Option</th>
+                <th>Correct Answer</th>
+                <th>✅/❌</th>
+            </thead>
+            <tbody>
+                
+            </tbody>
+        </table>
     </div>
 
 <script src="script.js"></script>
