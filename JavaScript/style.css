@@ -1,23 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+#marvel-logo{
+    height: 50px;
+}
+
+img {
+    border: 5px solid white;
+}
+
 .navbar {
     display: flex;
-    justify: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #F0131E;
+    height: 70px;
+}
+
+#title {
+    font-weight: bolder;
+    color: #FFF;
 }
 
 .option{
     display: flex;
+    
 }
 
 .question{
     display: grid;
     background: #faaaaa;
+    border-radius: 10px;
+    color: #FFF;
 }
 
 .btn{
     background: #ff3b3b;
     color: #FFF;
-    border-radius: 15px; 
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    padding: 15px;
 }
 
 .hidden{
     display: none;
+}
+
+#score{
+    font-size: 32px;
+    font: bold;
 }

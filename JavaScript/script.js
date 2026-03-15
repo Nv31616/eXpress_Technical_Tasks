@@ -84,7 +84,6 @@ function nextQuestion(){
 
         i+=1;
     } else {
-        document.getElementsByClassName('question')[0].classList.add('hidden');
         resultSummary()
     }
 
@@ -99,6 +98,15 @@ function shuffleArray(array){
         array[j] = temp;
     }
     return array;
+}
+
+function resultSummary(){
+    document.getElementsByClassName('question')[0].classList.add('hidden');
+    document.getElementById('quizTimer').add('hidden');
+    document.getElementById('questionTimer').add('hidden');
+    document.getElementsByClassName('Result')[0].remove('hidden')
+    const scoreText = document.getElementById('Score')
+    scoreText.textContent = `${score}`
 }
 
 const questionBank = [
@@ -180,6 +188,7 @@ const quizBtn = document.getElementById('quizButton')
 const questionBtn = document.getElementById('questionButton')
 const scoreBtn = document.getElementById('scoreButton')
 const nextBtn = document.getElementById('nextButton')
+const submitBtn = document.getElementById('submitButton')
 
 
 quizBtn.addEventListener('click',() => {

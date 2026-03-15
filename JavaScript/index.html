@@ -8,8 +8,9 @@
 </head>
 <body>
     <div class="navbar">
-        <h1>Marvel Trivia Quiz</h1>
-        <p id="quizTimer">Time: 02:00</p>
+        <img src="Marvel_Logo.svg" id="marvel-logo">
+        <h1 id="title">Trivia Quiz</h1>
+        <p id="quizTimer">Quiz Time: 02:00</p>
     </div>
     <div>
         <p id="questionTimer">00:12</p>
@@ -18,6 +19,7 @@
     <button class="btn" id="questionButton">Start Question</button>
     <button class="btn" id="scoreButton">Calculate Score</button>
     <button class="btn" id="nextButton">Next Question</button>
+    <button class="btn" id="submitButton">Submit & View Results</button>
 
     <div class="question hidden" id="">
         <p id="qText">Who is the leader of Avengers?</p>
@@ -43,6 +45,12 @@
         </div>
 
     </div>
+
+    <div class="Result hidden">
+        <h2>Your Score is</h2>
+        <p id="Score"></p>
+    </div>
+
 <script src="script.js"></script>
 </body>
 </html>
